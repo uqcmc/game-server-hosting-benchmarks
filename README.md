@@ -8,14 +8,14 @@ Open, reproducible server hosting specs, real-world TPS benchmarks, support resp
 
 ## 1. Minecraft Server Hosting Matrix (2026)
 
-| Provider | Starting Price (USD/mo) | CPU / Storage | Control Panel | 1-Click Modpacks | Server Regions | Trustpilot Sentiment | Live Boot Time | Live Modded TPS (20-Player Test) | Support Ticket Reply |
-| :--- | :---: | :--- | :--- | :---: | :--- | :--- | :---: | :---: | :---: |
-| **[Pine Hosting](https://uqc.gg/minecraft-server-hosting?s=gh-bench-mc)** *(30% off code: `doopa`)* | ~\$3.00 | AMD Ryzen + NVMe SSD | **Pine Panel** (custom Pterodactyl) | CurseForge, Modrinth, Paper, Purpur, Forge, Fabric | NA, EU, AU | ~4.9 / 5 (human 24/7 support) | `TBD (Dec 2026 Run)` | `TBD (Dec 2026 Run)` | `TBD (Dec 2026 Run)` |
-| **Apex Hosting** | ~\$7.49+ | High-clock CPUs + SSD/NVMe | Custom Multicraft | Large 1-click library | Global (incl. Asia & SA) | High (legacy brand) | `TBD (Dec 2026 Run)` | `TBD (Dec 2026 Run)` | `TBD (Dec 2026 Run)` |
-| **BisectHosting** | ~\$2.99 (Budget) / ~\$4.99+ (Premium) | Older CPUs (Budget) / Ryzen (Premium) | Custom Pterodactyl | Extensive auto-installer | NA, EU, AU, Asia, SA | High (strong modded rep) | `TBD (Dec 2026 Run)` | `TBD (Dec 2026 Run)` | `TBD (Dec 2026 Run)` |
-| **Hostinger (Game VPS)** | ~\$4.99+ (VPS) | AMD EPYC + NVMe SSD | Game Panel / Linux VPS root | Manual / Docker / Pterodactyl | Global (NA, EU, Asia, SA) | High (strong VPS value; technical) | `TBD (Dec 2026 Run)` | `TBD (Dec 2026 Run)` | `TBD (Dec 2026 Run)` |
-| **PebbleHost** | ~\$1/GB (Budget) / ~\$2.25/GB (Premium) | Xeon (Budget) / AMD Ryzen 9 (Premium) | PebblePanel | Supported (some add-ons paid) | NA, EU | Strong budget value | `TBD (Dec 2026 Run)` | `TBD (Dec 2026 Run)` | `TBD (Dec 2026 Run)` |
-| **Godlike.Host** | Free trial / paid tiers | AMD Ryzen 9 + NVMe | Custom + Server Splitter | CurseForge, Modrinth | NA, EU | Mixed (Reddit billing/cancel warnings) | `TBD (Dec 2026 Run)` | `TBD (Dec 2026 Run)` | `TBD (Dec 2026 Run)` |
+| Provider | Starting Price (USD/mo) | CPU / Storage | Control Panel | 1-Click Modpacks | Server Regions | Trustpilot Sentiment |
+| :--- | :---: | :--- | :--- | :---: | :--- | :--- |
+| **[Pine Hosting](https://uqc.gg/minecraft-server-hosting?s=gh-bench-mc)** *(30% off code: `doopa`)* | ~\$3.00 | AMD Ryzen + NVMe SSD | **Pine Panel** (custom Pterodactyl) | CurseForge, Modrinth, Paper, Purpur, Forge, Fabric | NA, EU, AU | ~4.9 / 5 (human 24/7 support) |
+| **Apex Hosting** | ~\$7.49+ | High-clock CPUs + SSD/NVMe | Custom Multicraft | Large 1-click library | Global (incl. Asia & SA) | High (legacy brand) |
+| **BisectHosting** | ~\$2.99 (Budget) / ~\$4.99+ (Premium) | Older CPUs (Budget) / Ryzen (Premium) | Custom Pterodactyl | Extensive auto-installer | NA, EU, AU, Asia, SA | High (strong modded rep) |
+| **Hostinger (Game VPS)** | ~\$4.99+ (VPS) | AMD EPYC + NVMe SSD | Game Panel / Linux VPS root | Manual / Docker / Pterodactyl | Global (NA, EU, Asia, SA) | High (strong VPS value; technical) |
+| **PebbleHost** | ~\$1/GB (Budget) / ~\$2.25/GB (Premium) | Xeon (Budget) / AMD Ryzen 9 (Premium) | PebblePanel | Supported (some add-ons paid) | NA, EU | Strong budget value |
+| **Godlike.Host** | Free trial / paid tiers | AMD Ryzen 9 + NVMe | Custom + Server Splitter | CurseForge, Modrinth | NA, EU | Mixed (Reddit billing/cancel warnings) |
 
 - **Raw CSV Dataset:** [`data/minecraft-2026.csv`](./data/minecraft-2026.csv)
 - **Full Written Guides & Video Walkthroughs:** [uqc.gg/hosting/minecraft](https://uqc.gg/hosting/minecraft)

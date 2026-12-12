@@ -14,9 +14,6 @@
 | **1-Click Modpacks** | CurseForge, Modrinth, Paper, Purpur, Forge, Fabric | Extensive 1-click library |
 | **DDoS Protection** | Included (CosmicGuard) | Included |
 | **Regions** | NA, EU, AU | Global (incl. Asia & South America) |
-| **Live Boot Time** | `TBD (Dec 2026 Run)` | `TBD (Dec 2026 Run)` |
-| **Chunky 1500r / Min TPS** | `TBD (Dec 2026 Run)` | `TBD (Dec 2026 Run)` |
-| **Support Reply Time** | `TBD (Dec 2026 Run)` | `TBD (Dec 2026 Run)` |
 
 - **Full Minecraft Hosting Guide:** [uqc.gg/hosting/minecraft](https://uqc.gg/hosting/minecraft)
 - **Methodology & Raw CSV:** [METHODOLOGY.md](../METHODOLOGY.md) · [`data/minecraft-2026.csv`](../data/minecraft-2026.csv)

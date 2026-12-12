@@ -15,9 +15,6 @@
 | **Modpack Installer** | CurseForge & Modrinth 1-click | Huge 1-click modpack catalog |
 | **Free Daily Backups** | Included | Included on most plans |
 | **Regions** | NA, EU, AU | Global (incl. Asia & South America) |
-| **Live Boot Time** | `TBD (Dec 2026 Run)` | `TBD (Dec 2026 Run)` |
-| **Chunky 1500r / Min TPS** | `TBD (Dec 2026 Run)` | `TBD (Dec 2026 Run)` |
-| **Support Reply Time** | `TBD (Dec 2026 Run)` | `TBD (Dec 2026 Run)` |
 
 - **Full Modded Minecraft Guide:** [uqc.gg/hosting/minecraft/modded](https://uqc.gg/hosting/minecraft/modded)
 - **Methodology & Raw CSV:** [METHODOLOGY.md](../METHODOLOGY.md) · [`data/minecraft-2026.csv`](../data/minecraft-2026.csv)
