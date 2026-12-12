@@ -51,6 +51,9 @@ Open, reproducible server hosting specs, real-world TPS benchmarks, support resp
 
 - [Pine Hosting vs. Apex Hosting (2026)](./comparisons/pine-vs-apex.md)
 - [Pine Hosting vs. BisectHosting (2026)](./comparisons/pine-vs-bisect.md)
+- [Pine Hosting vs. Hostinger (2026)](./comparisons/pine-vs-hostinger.md)
+- [Pine Hosting vs. PebbleHost (2026)](./comparisons/pine-vs-pebblehost.md)
+- [Pine Hosting vs. Godlike.Host (2026)](./comparisons/pine-vs-godlike.md)
 
 ---
 
