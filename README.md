@@ -18,7 +18,8 @@ Open, reproducible server hosting specs, real-world TPS benchmarks, support resp
 | **Godlike.Host** | Free trial / paid tiers | AMD Ryzen 9 + NVMe | Custom + Server Splitter | CurseForge, Modrinth | NA, EU | Mixed (Reddit billing/cancel warnings) |
 
 - **Raw CSV Dataset:** [`data/minecraft-2026.csv`](./data/minecraft-2026.csv)
-- **Full Written Guides & Video Walkthroughs:** [uqc.gg/hosting/minecraft](https://uqc.gg/hosting/minecraft)
+- **Interactive Minecraft Server RAM Calculator:** [uqc.gg/tools/minecraft-ram-calculator](https://uqc.gg/tools/minecraft-ram-calculator)
+- **Full Written Guides & Reviews:** [uqc.gg/hosting/minecraft](https://uqc.gg/hosting/minecraft) · [Pine Hosting Review (uqc.gg)](https://uqc.gg/hosting/pine-hosting-review)
 
 ---
 
@@ -26,14 +27,14 @@ Open, reproducible server hosting specs, real-world TPS benchmarks, support resp
 
 | Game | Primary Hardware Bottleneck | Key Admin Features to Check | Recommended Starting Guide |
 | :--- | :--- | :--- | :--- |
-| **Minecraft (Modded / SMP)** | Single-thread CPU clock + NVMe chunk I/O | 1-click CurseForge/Modrinth, Spark profiler support, daily backups | [Minecraft Hosting Guide (uqc.gg)](https://uqc.gg/hosting/minecraft) · [Pine Hosting (30% off `doopa`)](https://uqc.gg/minecraft-server-hosting?s=gh-bench-mc) |
+| **Minecraft (Modded / SMP)** | Single-thread CPU clock + NVMe chunk I/O | 1-click CurseForge/Modrinth, Spark profiler support, daily backups | [Minecraft Hosting Guide (uqc.gg)](https://uqc.gg/hosting/minecraft) · [RAM Calculator](https://uqc.gg/tools/minecraft-ram-calculator) · [Pine Hosting (30% off `doopa`)](https://uqc.gg/minecraft-server-hosting?s=gh-bench-mc) |
 | **Terraria** | Low RAM, high uptime stability | Easy TShock / tModLoader switching & world file uploads | [Terraria Hosting Guide (uqc.gg)](https://uqc.gg/hosting/terraria) |
 | **Project Zomboid (Build 42)** | Single-core CPU + RAM for large zombie populations | Easy `servertest.ini` & Steam Workshop mod ID config | [Project Zomboid Hosting Guide (uqc.gg)](https://uqc.gg/hosting/project-zomboid) |
 | **Palworld (1.0)** | High RAM (memory leak resilience) + auto-backups | Automated scheduled restarts & `PalWorldSettings.ini` editor | [Palworld Hosting Guide (uqc.gg)](https://uqc.gg/hosting/palworld) |
-| **Rust** | High CPU throughput + NVMe map loads + DDoS | Built-in RCON, Oxide/Carbon plugins, automated map wipes | [Pine Hosting Rust](https://uqc.gg/rust-server-hosting?s=gh-bench-rust) |
-| **Valheim (1.0)** | Low-latency routing + crossplay stability | BepInEx / Valheim Plus installer & world backup restores | [Pine Hosting Valheim](https://uqc.gg/valheim-server-hosting?s=gh-bench-valheim) |
+| **Rust** | High CPU throughput + NVMe map loads + DDoS | Built-in RCON, Oxide/Carbon plugins, automated map wipes | [Rust Hosting Guide (uqc.gg)](https://uqc.gg/hosting/rust) · [Pine Hosting Rust](https://uqc.gg/rust-server-hosting?s=gh-bench-rust) |
+| **Valheim (1.0)** | Low-latency routing + crossplay stability | BepInEx / Valheim Plus installer & world backup restores | [Valheim Hosting Guide (uqc.gg)](https://uqc.gg/hosting/valheim) · [Pine Hosting Valheim](https://uqc.gg/valheim-server-hosting?s=gh-bench-valheim) |
 | **Enshrouded** | High CPU + RAM for voxel terrain modifications | Automated save backups & easy version updates | [Enshrouded Hosting Guide (uqc.gg)](https://uqc.gg/hosting/enshrouded) |
-| **Hytale (Chapter 1)** | Single-core CPU + mod/script flexibility | Fast panel deployment & clean file/SFTP access | [Pine Hosting Hytale](https://uqc.gg/hytale-server-hosting?s=gh-bench-hytale) |
+| **Hytale (Chapter 1)** | Single-core CPU + mod/script flexibility | Fast panel deployment & clean file/SFTP access | [Hytale Hosting Guide (uqc.gg)](https://uqc.gg/hosting/hytale) · [Pine Hosting Hytale](https://uqc.gg/hytale-server-hosting?s=gh-bench-hytale) |
 
 ---
 
