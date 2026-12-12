@@ -47,13 +47,15 @@ Open, reproducible server hosting specs, real-world TPS benchmarks, support resp
 
 ---
 
-## 4. Head-to-Head Comparisons
+## 4. Head-to-Head Comparisons & Technical Guides
 
 - [Pine Hosting vs. Apex Hosting (2026)](./comparisons/pine-vs-apex.md)
 - [Pine Hosting vs. BisectHosting (2026)](./comparisons/pine-vs-bisect.md)
 - [Pine Hosting vs. Hostinger (2026)](./comparisons/pine-vs-hostinger.md)
 - [Pine Hosting vs. PebbleHost (2026)](./comparisons/pine-vs-pebblehost.md)
 - [Pine Hosting vs. Godlike.Host (2026)](./comparisons/pine-vs-godlike.md)
+- [Why Single-Core Ryzen Clock Speed Matters More Than Cheap RAM for Minecraft Servers (DEV.to)](https://dev.to/uqcmc/why-single-core-ryzen-clock-speed-matters-more-than-cheap-ram-for-minecraft-servers-2026-admin-48l5)
+- [Pine Hosting vs. Apex Hosting (2026): Pricing, Control Panel & Support Compared (Medium)](https://medium.com/@uqcmc/pine-hosting-vs-apex-hosting-2026-pricing-control-panel-support-compared-01d646f1e0e2)
 
 ---
 
