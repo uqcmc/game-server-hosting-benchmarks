@@ -1,0 +1,7 @@
+host,plan_name,ram_gb,monthly_usd_regular,monthly_usd_promo,region,cpu_model,storage,panel,boot_sec,chunky_1500_sec,chunky_cps,avg_tps,min_tps,avg_mspt,support_reply_min,support_human,cancel_self_serve,trustpilot_score,spark_url,tested_date
+Pine Hosting,Standard/Performance,8,TBD,TBD,US Central,AMD Ryzen (verify on node),NVMe SSD,Pine Panel,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,4.9,TBD,2026-12-XX
+Apex Hosting,8GB Plan,8,TBD,TBD,US East/Central,TBD (verify on node),SSD/NVMe,Multicraft,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,4.6,TBD,2026-12-XX
+BisectHosting,Premium 8GB,8,TBD,TBD,US East/Central,AMD Ryzen (verify on node),NVMe SSD,Custom Pterodactyl,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,4.7,TBD,2026-12-XX
+Hostinger,KVM 2 Game VPS,8,TBD,TBD,US East/Central,AMD EPYC (verify on node),NVMe SSD,Game Panel / VPS,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,4.6,TBD,2026-12-XX
+PebbleHost,Premium 8GB,8,TBD,TBD,US East/Central,AMD Ryzen 9 (verify on node),NVMe SSD,PebblePanel,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,4.6,TBD,2026-12-XX
+Godlike.Host,8GB Plan,8,TBD,TBD,US East/Central,AMD Ryzen 9 (verify on node),NVMe SSD,Custom + Splitter,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,4.5,TBD,2026-12-XX
