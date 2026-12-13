@@ -59,6 +59,9 @@ Open, reproducible server hosting specs, real-world TPS benchmarks, support resp
 - [Pine Hosting vs. Apex Hosting (2026): Pricing, Control Panel & Support Compared (Medium)](https://medium.com/@uqcmc/pine-hosting-vs-apex-hosting-2026-pricing-control-panel-support-compared-01d646f1e0e2)
 - [Pine Hosting vs. Hostinger (2026): Managed Minecraft Panel vs. DIY Game VPS (Substack)](https://uqcmc.substack.com/p/pine-hosting-vs-hostinger-2026-managed)
 - [Pine Hosting vs. Godlike.Host (2026): Which One Should You Actually Use? (Substack)](https://uqcmc.substack.com/p/pine-hosting-vs-godlikehost-2026)
+- [Pine Hosting vs. BisectHosting (2026): Which One Handles Modded Minecraft Better? (Medium)](https://medium.com/@uqcmc/pine-hosting-vs-bisecthosting-2026-which-one-handles-modded-minecraft-better-6b11ce9cb3b6)
+- [Best Hytale Server Hosting for Chapter 1 (2026) (Substack)](https://uqcmc.substack.com/p/best-hytale-server-hosting-for-chapter)
+- [Project Zomboid Build 42 & Enshrouded Dedicated Server Tuning (2026) (DEV.to)](https://dev.to/uqcmc/project-zomboid-build-42-enshrouded-dedicated-server-tuning-2026-ram-workshop-mods-backups-48pf)
 
 ---
 
