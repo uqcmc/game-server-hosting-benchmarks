@@ -62,6 +62,7 @@ Open, reproducible server hosting specs, real-world TPS benchmarks, support resp
 - [Pine Hosting vs. BisectHosting (2026): Which One Handles Modded Minecraft Better? (Medium)](https://medium.com/@uqcmc/pine-hosting-vs-bisecthosting-2026-which-one-handles-modded-minecraft-better-6b11ce9cb3b6)
 - [Best Hytale Server Hosting for Chapter 1 (2026) (Substack)](https://uqcmc.substack.com/p/best-hytale-server-hosting-for-chapter)
 - [Project Zomboid Build 42 & Enshrouded Dedicated Server Tuning (2026) (DEV.to)](https://dev.to/uqcmc/project-zomboid-build-42-enshrouded-dedicated-server-tuning-2026-ram-workshop-mods-backups-48pf)
+- [Best Palworld 1.0 Server Hosting (2026): RAM, Save Backups & Fixing Rubber-Banding (Substack)](https://uqcmc.substack.com/p/best-palworld-10-server-hosting-2026)
 
 ---
 
