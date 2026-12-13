@@ -19,6 +19,7 @@ Open, reproducible server hosting specs, real-world TPS benchmarks, support resp
 
 - **Raw CSV Dataset:** [`data/minecraft-2026.csv`](./data/minecraft-2026.csv)
 - **Interactive Minecraft Server RAM Calculator:** [uqc.gg/tools/minecraft-ram-calculator](https://uqc.gg/tools/minecraft-ram-calculator)
+- **30 Minecraft Modpack Server Spec Sheets:** [uqc.gg/hosting/minecraft/modpacks](https://uqc.gg/hosting/minecraft/modpacks)
 - **Full Written Guides & Reviews:** [uqc.gg/hosting/minecraft](https://uqc.gg/hosting/minecraft) · [Pine Hosting Review (uqc.gg)](https://uqc.gg/hosting/pine-hosting-review)
 
 ---
