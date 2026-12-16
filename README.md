@@ -20,7 +20,8 @@ Open, reproducible server hosting specs, real-world TPS benchmarks, support resp
 - **Raw CSV Dataset:** [`data/minecraft-2026.csv`](./data/minecraft-2026.csv)
 - **Interactive Minecraft Server RAM Calculator:** [uqc.gg/tools/minecraft-ram-calculator](https://uqc.gg/tools/minecraft-ram-calculator)
 - **30 Minecraft Modpack Server Spec Sheets:** [uqc.gg/hosting/minecraft/modpacks](https://uqc.gg/hosting/minecraft/modpacks)
-- **Full Written Guides & Reviews:** [uqc.gg/hosting/minecraft](https://uqc.gg/hosting/minecraft) · [Pine Hosting Review (uqc.gg)](https://uqc.gg/hosting/pine-hosting-review)
+- **Bedrock & GeyserMC Crossplay Guide:** [uqc.gg/hosting/minecraft/bedrock](https://uqc.gg/hosting/minecraft/bedrock) · **Watch Video Walkthrough:** [uqc.gg/watch/minecraft-hosting](https://uqc.gg/watch/minecraft-hosting)
+- **Full Written Guides & Reviews:** [uqc.gg/hosting/minecraft](https://uqc.gg/hosting/minecraft) · [Pine Hosting Review (uqc.gg)](https://uqc.gg/hosting/pine-hosting-review) · [7 Days to Die](https://uqc.gg/hosting/7-days-to-die) · [Satisfactory](https://uqc.gg/hosting/satisfactory)
 
 ---
 
@@ -64,6 +65,9 @@ Open, reproducible server hosting specs, real-world TPS benchmarks, support resp
 - [Best Hytale Server Hosting for Chapter 1 (2026) (Substack)](https://uqcmc.substack.com/p/best-hytale-server-hosting-for-chapter)
 - [Project Zomboid Build 42 & Enshrouded Dedicated Server Tuning (2026) (DEV.to)](https://dev.to/uqcmc/project-zomboid-build-42-enshrouded-dedicated-server-tuning-2026-ram-workshop-mods-backups-48pf)
 - [Best Palworld 1.0 Server Hosting (2026): RAM, Save Backups & Fixing Rubber-Banding (Substack)](https://uqcmc.substack.com/p/best-palworld-10-server-hosting-2026)
+- [Best Minecraft Bedrock & Java Crossplay Server Hosting (2026): Realms vs Native Bedrock vs Paper + GeyserMC (DEV.to)](https://dev.to/uqcmc/best-minecraft-bedrock-java-crossplay-server-hosting-2026-realms-vs-native-bedrock-vs-paper--1eoc)
+- [Pine Hosting vs. PebbleHost (2026): Raw Budget Pricing vs Easy Config Panel (Substack)](https://uqcmc.substack.com/p/pine-hosting-vs-pebblehost-2026-raw)
+- [Aternos Alternatives & Free 24/7 Minecraft Server Hosting Breakdown (Quora)](https://www.quora.com/What-are-some-good-and-free-Minecraft-server-hosting-websites-which-allow-us-to-run-the-server-24-7/answer/Uqc)
 
 ---
 
